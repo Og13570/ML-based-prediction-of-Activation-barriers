@@ -85,5 +85,4 @@ papermill 1st_90_10_Model_1_Hyperparameter.ipynb output.ipynb
 | `Prediction_Validation_Data_with_Descriptor.xlsx` | DFT vs. predicted barriers for the Ni / NiB validation reactions |
 | `Ni NiB Comparison <model>.jpg`, `DFT ML Comparison <model>.jpg` | Comparison plots |
 
-Results are saved after every algorithm finishes, so a crash late in the grid search does not lose
-the earlier results.
+
